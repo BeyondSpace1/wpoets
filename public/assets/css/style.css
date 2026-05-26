@@ -1,0 +1,112 @@
+:root {
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --bg-light: #f8fafc;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --white: #ffffff;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2-4px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-main);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.custom-nav-pills .nav-link {
+    color: var(--text-main);
+    background: none;
+    border-radius: 0;
+    text-align: left;
+    transition: all 0.2s ease;
+}
+
+.custom-nav-pills .nav-link:hover {
+    background-color: #f1f5f9;
+    color: var(--primary-color);
+}
+
+.custom-nav-pills .nav-link.active {
+    background-color: var(--white);
+    color: var(--primary-color);
+    border-left: 4px solid var(--primary-color);
+}
+
+.ratio-1x1 {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background: #e2e8f0;
+}
+
+.sync-image-container {
+    background: #fff;
+    transition: transform 0.3s ease;
+}
+
+.sync-image-container:hover {
+    transform: scale(1.02);
+}
+
+/* Slick Customization */
+.slick-dots {
+    bottom: -40px;
+}
+
+.slick-dots li button:before {
+    font-size: 10px;
+    color: var(--primary-color);
+}
+
+.slick-prev:before, .slick-next:before {
+    color: var(--primary-color);
+    font-size: 24px;
+}
+
+.slick-prev { left: -40px; }
+.slick-next { right: -40px; }
+
+/* Loading States */
+.loading-overlay {
+    position: relative;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Mobile Specific */
+@media (max-width: 767.98px) {
+    .mobile-slide-item {
+        height: 450px;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        display: flex !important;
+        align-items: flex-end;
+        padding: 30px;
+        color: #fff;
+    }
+
+    .mobile-slide-item::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(0deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 60%);
+    }
+
+    .mobile-slide-content {
+        position: relative;
+        z-index: 1;
+    }
+
+    .accordion-button:not(.collapsed) {
+        background-color: var(--primary-color);
+        color: var(--white);
+    }
+}

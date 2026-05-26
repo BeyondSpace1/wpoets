@@ -1,0 +1,32 @@
+# Composer
+vendor/
+composer.lock
+
+# Configuration
+.env
+src/Config/local.php
+
+# Logs
+*.log
+/var/log/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+tmp/
+temp/
+test_*.php
+debug.php
+
+# Web Server
+.htaccess
